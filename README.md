@@ -6,7 +6,7 @@ This project demonstrates the implementation of **Cross-Validation** and **GridS
 
 The main objective is to understand how machine learning models can be evaluated more reliably using cross-validation and optimized through hyperparameter tuning.
 
-## Objectives
+## Objectives 
 
 - Understand the concept of Cross-Validation.
 - Implement K-Fold Cross-Validation.
